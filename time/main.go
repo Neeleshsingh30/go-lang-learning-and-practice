@@ -1,0 +1,22 @@
+package main
+
+import (
+	"fmt"
+	"time"
+)
+
+func main() {
+
+	currentTime := time.Now()
+	fmt.Println("Current time :", currentTime)
+	fmt.Printf("type of currentTime %T\n", currentTime)
+
+	formatted := currentTime.Format("02/01/2006, Monday")
+	fmt.Println("Formatted time : ", formatted)
+
+	layout_str := "02/01/2006"
+	datestr := "25/11/2030"
+	formatted_time, _ := time.Parse(layout_str, datestr)
+	fmt.Println("formatted_time :", formatted_time)
+
+}
